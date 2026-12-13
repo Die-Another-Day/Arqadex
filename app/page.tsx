@@ -35,12 +35,12 @@ export default function HomePage() {
             <HeroSection />
             <MultiplayerSpotlight />
             <AdSlot size="728x90" className="px-6 py-2" />
+            <AdSlot size="300x250" className="px-6 py-2" />
             <FeaturedGame />
             <GameGrid />
             <NativeAd className="px-6 py-2" />
             <Cabinet />
             <PlatformSection />
-            <AdSlot size="300x250" className="px-6 py-2" />
             <LabSection />
             <SponsoredCard className="px-6 py-2" />
             <AboutSection />
