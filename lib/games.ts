@@ -1458,7 +1458,8 @@ export const GAME_DETAILS: Record<string, Partial<GameDetail>> = {
       'Smash every bottle to clear the level — some bottles need a harder hit.',
       'Chain blasts for combos and climb the leaderboard.',
     ],
-    screenshots: [],
+    screenshots: ['/games/bottle-blast/shot-1.png', '/games/bottle-blast/shot-2.png'],
+    videos: ['/games/bottle-blast/clip-1.mp4'],
     rules: [
       'Throw stones to smash bottles — clear every bottle on the shelf to finish the level.',
       'You have a limited number of stones per level, so make every throw count.',
