@@ -13,8 +13,6 @@ import Footer from '@/components/Footer'
 import CustomCursor from '@/components/CustomCursor'
 import ParticleCanvas from '@/components/ParticleCanvas'
 import SmoothScroll from '@/components/SmoothScroll'
-import AdSlot, { SponsoredCard } from '@/components/AdSlot'
-import NativeAd from '@/components/NativeAd'
 import { ThemeProvider } from '@/components/theme'
 
 // These three only touch window/canvas inside useEffect, so they are safe
@@ -34,15 +32,11 @@ export default function HomePage() {
           <div className="relative z-10">
             <HeroSection />
             <MultiplayerSpotlight />
-            <AdSlot size="728x90" className="px-6 py-2" />
-            <AdSlot size="300x250" className="px-6 py-2" />
             <FeaturedGame />
             <GameGrid />
-            <NativeAd className="px-6 py-2" />
             <Cabinet />
             <PlatformSection />
             <LabSection />
-            <SponsoredCard className="px-6 py-2" />
             <AboutSection />
             <Footer />
           </div>

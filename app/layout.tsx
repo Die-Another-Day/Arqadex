@@ -1,6 +1,5 @@
 import type { Metadata, Viewport } from 'next'
 import './globals.css'
-import SiteAds from '@/components/SiteAds'
 
 // v2.7 fullscreen shell: let game pages extend under the phone
 // notch / status bar so the frame is truly edge to edge.
@@ -150,8 +149,6 @@ export default function RootLayout({
       </head>
       <body className="antialiased" style={{ background: 'var(--bg)', color: 'var(--text)' }} suppressHydrationWarning>
         {children}
-        {/* Adsterra popunder + social bar, site-wide (skipped on /submit/). */}
-        <SiteAds />
       </body>
     </html>
   )

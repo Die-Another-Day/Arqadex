@@ -2,8 +2,6 @@ import type { Metadata } from 'next'
 import { notFound } from 'next/navigation'
 import { GAMES, gameDetail, videoGameJsonLd } from '@/lib/games'
 import GameDetailClient from '@/components/GameDetailClient'
-import AdSlot from '@/components/AdSlot'
-import NativeAd from '@/components/NativeAd'
 
 export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }): Promise<Metadata> {
   const { slug } = await params
@@ -140,13 +138,9 @@ export default async function GameDetailPage({ params }: { params: Promise<{ slu
           </div>
         )}
 
-        <AdSlot size="728x90" className="mt-8" />
-
         {/* ---- about ---- */}
         <h2 className="font-black tracking-widest text-sm mt-8 mb-3" style={{ fontFamily: 'var(--font-orbitron)' }}>ABOUT THIS GAME</h2>
         <p className="text-[15px] leading-relaxed" style={{ color: 'var(--muted)' }}>{detail.description}</p>
-
-        <NativeAd className="mt-8" />
 
         {/* ---- how to play ---- */}
         <h2 className="font-black tracking-widest text-sm mt-8 mb-3" style={{ fontFamily: 'var(--font-orbitron)' }}>HOW TO PLAY</h2>
@@ -174,8 +168,6 @@ export default async function GameDetailPage({ params }: { params: Promise<{ slu
           Developer: ARQADEX · Category: Game · Plays instantly in your browser — no downloads, no accounts.
           Installing adds this game to your home screen so it opens straight into the game.
         </p>
-
-        <AdSlot size="300x250" className="mt-8" />
       </div>
     </main>
   )

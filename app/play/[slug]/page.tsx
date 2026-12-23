@@ -1,8 +1,6 @@
 import type { Metadata } from 'next'
 import { notFound } from 'next/navigation'
 import GameShell from '@/components/GameShell'
-import AdSlot from '@/components/AdSlot'
-import NativeAd from '@/components/NativeAd'
 import { GAMES, gameDetail, videoGameJsonLd } from '@/lib/games'
 
 /** Per-game metadata so each play page can rank on its own keyword title
@@ -103,9 +101,6 @@ export default async function PlayPage({ params }: { params: Promise<{ slug: str
             <p className="text-sm leading-relaxed mb-6" style={{ color: 'var(--muted)' }}>
               {detail.description}
             </p>
-            {/* Ads live only in this below-the-frame section — never above
-                or next to the game, which keeps the full first screen. */}
-            <AdSlot size="728x90" className="mb-8" />
             <h3 className={h3} style={h3Style}>
               HOW TO PLAY
             </h3>
@@ -160,14 +155,12 @@ export default async function PlayPage({ params }: { params: Promise<{ slug: str
                 </div>
               </>
             )}
-            <NativeAd className="mb-8" />
             <p className="text-xs leading-relaxed" style={{ color: 'var(--muted)' }}>
               {meta.title} is free to play online on Arqadex — no download, no sign-up, no install.
               Play solo against bots or with friends in live rooms, on any phone or computer.
               More free online games on Arqadex: UNO, Ludo, Snake and Ladders, Terra Claim, Neon Duel and Bus Yatra.{' '}
               <a href="/" style={{ color: 'var(--accent)', fontWeight: 700 }}>Browse all games →</a>
             </p>
-            <AdSlot size="300x250" className="mt-8" />
           </div>
         </section>
       )}
